@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radar en Salud Pública · Edición 12</title>
+<meta name="description" content="Actualización semanal de evidencia en salud pública, epidemiología y metodología de la investigación, dirigida a la comunidad universitaria y al público general.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://radarsaludpublica.cl/ediciones/12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Radar en Salud Pública">
+<meta property="og:title" content="Radar en Salud Pública · Edición 12">
+<meta property="og:description" content="Actualización semanal de evidencia en salud pública, epidemiología y metodología de la investigación, dirigida a la comunidad universitaria y al público general.">
+<meta property="og:url" content="https://radarsaludpublica.cl/ediciones/12">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://radarsaludpublica.cl/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Radar en Salud Pública">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  .logo{margin:0 0 1.1rem;line-height:0}.logo svg{display:block;height:clamp(64px,9vw,88px);width:auto}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .edicion span:nth-child(3){flex-basis:100%}
+
+  html{scroll-padding-top:1rem}
+  body{margin:0;padding:0}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root{
+    color-scheme:dark;
+    --paper:#0d1618;
+    --surface:#152124;
+    --ink:#e4ecec;
+    --muted:#93a7ac;
+    --rule:#26363a;
+    --rule-soft:#1c2a2d;
+    --accent:#5cbfb6;
+    --t-onco:#d98ba3;
+    --t-sist:#7db4dd;
+    --t-epi:#79bf97;
+    --t-met:#d3a45f;
+    --t-eco:#b79ae0;
+    --shadow:0 1px 2px rgba(0,0,0,.3);
+
+    --max:70ch;
+    --step--1:.8125rem;
+    --step-0:1rem;
+    --step-1:1.1875rem;
+    --step-2:1.5rem;
+    --step-3:2rem;
+    --step-4:2.75rem;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:var(--step-0);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word;
+  }
+  h1,h2,h3,.q,.meta{overflow-wrap:break-word}
+  img,table{max-width:100%}
+  .wrap{max-width:calc(var(--max) + 8rem);margin:0 auto;padding:3.5rem 1.5rem 5rem}
+  a{color:inherit}
+  h1,h2,h3{font-family:Spectral,Georgia,serif;text-wrap:balance;margin:0;font-weight:600;line-height:1.2}
+
+  /* ---------- cabecera ---------- */
+  .masthead{border-bottom:1px solid var(--ink);padding-bottom:1.25rem}
+  .kicker{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 .75rem
+  }
+  h1{font-size:var(--step-4);letter-spacing:-.015em}
+  .edicion{
+    display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;align-items:baseline;
+    margin-top:.5rem;font-family:"IBM Plex Mono",monospace;
+    font-size:var(--step--1);color:var(--muted)
+  }
+  .standfirst{
+    font-family:Spectral,Georgia,serif;font-size:var(--step-1);
+    max-width:var(--max);margin:1.75rem 0 0;color:var(--ink)
+  }
+
+  /* ---------- panel de búsqueda ---------- */
+  .busqueda{
+    margin:2.5rem 0 0;padding:1.25rem 1.4rem;
+    background:var(--surface);border:1px solid var(--rule-soft);
+  }
+  .busqueda h2{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;
+    font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:1rem
+  }
+  .consultas{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+  .consultas li{
+    display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;align-items:baseline;
+    padding-bottom:.7rem;border-bottom:1px solid var(--rule-soft)
+  }
+  .consultas li:last-child{border-bottom:0;padding-bottom:0}
+  .q{font-family:"IBM Plex Mono",monospace;font-size:var(--step--1)}
+  .n{
+    font-family:"IBM Plex Mono",monospace;font-size:var(--step--1);
+    color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap
+  }
+  .totales{
+    margin:1.1rem 0 0;padding-top:.9rem;border-top:1px solid var(--rule);
+    font-size:var(--step--1);color:var(--muted)
+  }
+  .totales strong{color:var(--ink);font-variant-numeric:tabular-nums}
+
+  /* ---------- secciones ---------- */
+  .tema{margin-top:3.5rem}
+  .tema-cab{
+    display:flex;align-items:baseline;gap:.9rem;
+    padding-bottom:.6rem;border-bottom:2px solid var(--hue)
+  }
+  .tema-cab h2{font-size:var(--step-2);color:var(--hue)}
+  .tema-cab .cuenta{
+    margin-left:auto;font-family:"IBM Plex Mono",monospace;
+    font-size:var(--step--1);color:var(--muted);font-variant-numeric:tabular-nums
+  }
+  .tema[data-hue="onco"]{--hue:var(--t-onco)}
+  .tema[data-hue="sist"]{--hue:var(--t-sist)}
+  .tema[data-hue="epi"]{--hue:var(--t-epi)}
+  .tema[data-hue="met"]{--hue:var(--t-met)}
+
+  .fichas{display:grid;gap:0;margin-top:.5rem}
+  .ficha{
+    padding:1.5rem 0;border-bottom:1px solid var(--rule-soft);
+    max-width:var(--max)
+  }
+  .ficha:last-child{border-bottom:0}
+  .meta{
+    font-family:"IBM Plex Mono",monospace;font-size:var(--step--1);
+    color:var(--muted);display:flex;flex-wrap:wrap;gap:.3rem .6rem;margin-bottom:.4rem
+  }
+  .meta .revista{color:var(--hue);font-weight:500}
+  .meta .sep{opacity:.45}
+  .ficha h3{font-size:var(--step-1);line-height:1.3}
+  .ficha h3 a{text-decoration:none;background-image:linear-gradient(var(--rule),var(--rule));background-size:100% 1px;background-position:0 100%;background-repeat:no-repeat;padding-bottom:.08em}
+  .ficha h3 a:hover{background-image:linear-gradient(var(--hue),var(--hue))}
+  .ficha p{margin:.55rem 0 0;color:var(--ink)}
+  .porque{
+    margin-top:.6rem;padding-left:.85rem;border-left:2px solid var(--hue);
+    font-size:var(--step--1);color:var(--muted)
+  }
+  .porque b{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.9em;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--hue);
+    display:block;margin-bottom:.15rem
+  }
+
+  /* ---------- metodología ---------- */
+  .metodo{
+    margin-top:4.5rem;padding-top:2rem;border-top:1px solid var(--ink);
+    max-width:var(--max)
+  }
+  .metodo h2{font-size:var(--step-2);margin-bottom:1rem}
+  .metodo h3{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:var(--step--1);
+    letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+    margin:1.9rem 0 .5rem
+  }
+  .metodo p{margin:.6rem 0;color:var(--muted)}
+  .metodo ul{margin:.6rem 0;padding-left:1.1rem;color:var(--muted)}
+  .metodo li{margin:.35rem 0}
+  .metodo strong{color:var(--ink);font-weight:600}
+  .pendiente{
+    margin-top:1.5rem;padding:1rem 1.2rem;background:var(--surface);
+    border-left:2px solid var(--accent);font-size:var(--step--1);color:var(--muted)
+  }
+  .pendiente b{color:var(--ink)}
+
+  .pie{
+    margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--rule);
+    font-family:"IBM Plex Mono",monospace;font-size:var(--step--1);color:var(--muted)
+  }
+
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  @media (max-width:640px){
+    :root{--step-4:2.05rem;--step-3:1.7rem;--step-2:1.3rem;--step-1:1.125rem}
+    .wrap,.shell{padding:2.25rem 1rem 3.25rem}
+    .consultas li{grid-template-columns:1fr}
+    .busqueda{padding:1rem 1.1rem}
+    .tema{margin-top:2.5rem}
+    .ficha{padding:1.25rem 0}
+    .metodo{margin-top:3.25rem}
+    .tema-cab{flex-wrap:wrap;gap:.35rem .7rem}
+    .tema-cab .cuenta{margin-left:0;width:100%}
+  }
+  @media (max-width:420px){
+    :root{--step-4:1.8rem}
+    .wrap,.shell{padding:2rem .9rem 3rem}
+  }
+
+  .aviso{
+    margin:1.6rem 0 0;padding:.9rem 1.15rem;
+    background:var(--surface);border-left:2px solid var(--accent);
+    font-size:var(--step--1);line-height:1.55;color:var(--muted);
+    max-width:var(--max)
+  }
+
+
+  /* ---------- navegacion ---------- */
+  .shell{max-width:calc(var(--max) + 22rem);margin:0 auto;padding:3.5rem 1.5rem 5rem}
+  .nav{margin:0 0 2.75rem;padding:0 0 1.35rem;border-bottom:1px solid var(--rule)}
+  .nav h2{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:var(--step--1);
+    letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 .7rem
+  }
+  .nav ul{list-style:none;margin:0;padding:0}
+  .nav-sec{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
+  .nav-sec a{
+    font-size:var(--step--1);color:var(--muted);text-decoration:none;
+    border-bottom:1px solid transparent;padding-bottom:.1rem
+  }
+  .nav-sec a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+  .archivo{margin-top:1.35rem}
+  .archivo summary{
+    font-family:"IBM Plex Mono",monospace;font-size:var(--step--1);
+    color:var(--accent);cursor:pointer
+  }
+  .archivo summary:hover{text-decoration:underline}
+  .archivo ul{margin:.75rem 0 0;display:grid;gap:.5rem}
+  .archivo a{font-size:var(--step--1);color:var(--muted);text-decoration:none;display:block}
+  .archivo a:hover{color:var(--ink)}
+  .archivo .fecha{opacity:.65}
+  .archivo .actual{color:var(--accent)}
+  .tema,.metodo{scroll-margin-top:2rem}
+
+  @media (min-width:1080px){
+    .shell{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:4.5rem;align-items:start}
+    .nav{position:sticky;top:2.5rem;margin:0;padding:0;border-bottom:0}
+    .nav-sec{flex-direction:column;gap:.55rem}
+    .contenido{min-width:0}
+  }
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  /* ---------- edición 07: eco y destacados ---------- */
+  .tema[data-hue="eco"]{--hue:var(--t-eco)}
+  .esencial{
+    margin:1.9rem 0 0;padding:1.15rem 1.4rem;
+    background:var(--surface);border-left:2px solid var(--accent);
+    max-width:var(--max)
+  }
+  .esencial h2{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;
+    font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 .6rem
+  }
+  .esencial ul{margin:0;padding-left:1.15rem;display:grid;gap:.6rem}
+  .esencial li{
+    font-family:Spectral,Georgia,serif;font-size:var(--step-1);
+    line-height:1.45;color:var(--ink)
+  }
+  .esencial li::marker{color:var(--accent)}
+  .esencial strong{font-weight:600}
+  .esencial a{
+    text-decoration:none;
+    background-image:linear-gradient(var(--rule),var(--rule));
+    background-size:100% 1px;background-position:0 100%;background-repeat:no-repeat;
+    padding-bottom:.08em
+  }
+  .esencial a:hover{background-image:linear-gradient(var(--accent),var(--accent))}
+  .ficha[id]{scroll-margin-top:2rem}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <p style="max-width:70ch;margin:0 0 2.25rem;padding:.75rem 1rem;background:var(--surface);border-left:2px solid var(--accent);font-family:'IBM Plex Mono',monospace;font-size:.8125rem;color:var(--muted)">
+    Edición archivada. <a href="../index.html" style="color:var(--accent)">Volver a la edición actual del Radar en Salud Pública</a>
+  </p>
+
+  <header class="masthead">
+    <h1 class="logo"><span class="sr">Radar en Salud Pública — boletín semanal</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="22 14 338 92" aria-hidden="true" focusable="false"><g transform="translate(6,0)"><g fill="none" stroke="#e4ecec" stroke-width="2.6" stroke-linecap="round"><circle cx="60" cy="60" r="40"/><path d="M78.79 53.16A20 20 0 1 1 53.16 41.21"/><path d="M60 60L88.28 31.72" stroke="#5cbfb6"/></g><circle cx="60" cy="60" r="3" fill="#e4ecec"/><circle cx="96.77" cy="23.23" r="4.6" fill="#5cbfb6"/></g><g transform="translate(148,62)"><path d="M4.16 0.0V-1.024L9.28 -3.584V-38.656L4.16 -41.216V-42.24H20.672Q27.392 -42.24 31.264000000000003 -39.456Q35.136 -36.672000000000004 35.136 -31.808Q35.136 -28.224 32.704 -25.375999999999998Q30.272000000000002 -22.528 26.240000000000002 -21.056L38.4 -3.3280000000000003L42.624 -1.024V0.0H33.408L20.992 -19.392H15.040000000000001V-3.648L19.84 -1.024V0.0ZM19.2 -38.72H15.040000000000001V-22.912H19.584Q23.616 -22.912 26.272 -25.183999999999997Q28.928 -27.456 28.928 -30.976Q28.928 -34.56 26.336 -36.64Q23.744 -38.72 19.2 -38.72ZM52.288000000000004 0.64Q49.28 0.64 47.29600000000001 -1.1199999999999999Q45.312000000000005 -2.88 45.312000000000005 -6.016Q45.312000000000005 -9.152000000000001 47.648 -11.456Q49.984 -13.76 55.488 -15.040000000000001L61.568 -16.448V-21.12Q61.568 -23.36 59.936 -24.928Q58.304 -26.496000000000002 56.064 -26.496000000000002Q55.168000000000006 -26.496000000000002 54.272000000000006 -26.304000000000002Q53.376000000000005 -26.112000000000002 51.904 -25.408V-19.52H47.808Q46.784000000000006 -19.52 46.36800000000001 -20.0Q45.952000000000005 -20.48 45.952000000000005 -21.696Q45.952000000000005 -23.488 47.488 -25.28Q49.024 -27.072 51.68 -28.256Q54.336 -29.44 57.664 -29.44Q62.272000000000006 -29.44 64.48 -27.552Q66.688 -25.664 66.688 -22.464000000000002V-4.288Q67.136 -3.84 68.0 -3.52Q68.864 -3.2 70.272 -3.2H72.70400000000001L72.896 -3.072V-2.88Q72.128 -1.472 70.624 -0.416Q69.12 0.64 66.944 0.64Q64.96000000000001 0.64 63.712 -0.416Q62.464 -1.472 61.952 -3.2H61.568Q59.904 -1.6 57.44 -0.48000000000000004Q54.976 0.64 52.288000000000004 0.64ZM50.304 -7.296Q50.304 -3.3280000000000003 55.104 -3.3280000000000003Q56.64 -3.3280000000000003 58.144000000000005 -3.648Q59.648 -3.968 61.568 -4.8V-14.272Q56.448 -13.312000000000001 54.08 -12.256Q51.712 -11.200000000000001 51.008 -9.984000000000002Q50.304 -8.768 50.304 -7.296ZM87.55199999999999 0.64Q84.35199999999999 0.64 81.82399999999998 -0.96Q79.29599999999999 -2.56 77.856 -5.472Q76.416 -8.384 76.416 -12.416Q76.416 -17.856 78.52799999999999 -21.664Q80.64 -25.472 84.16 -27.456000000000003Q87.67999999999999 -29.44 91.84 -29.44Q93.63199999999999 -29.44 94.976 -29.28Q96.32 -29.12 97.40799999999999 -28.864V-40.704L93.24799999999999 -44.032000000000004V-44.480000000000004L102.14399999999999 -48.0H102.52799999999999V-2.88L107.072 -1.024V0.0H98.048L97.536 -3.2640000000000002H97.088Q94.65599999999999 -1.216 92.416 -0.288Q90.17599999999999 0.64 87.55199999999999 0.64ZM81.536 -13.888Q81.536 -8.64 84.352 -6.208Q87.16799999999999 -3.7760000000000002 91.072 -3.7760000000000002Q92.60799999999999 -3.7760000000000002 94.24 -4.256Q95.872 -4.736 97.40799999999999 -5.696V-23.616Q95.872 -24.96 94.368 -25.632Q92.86399999999999 -26.304000000000002 91.008 -26.304000000000002Q88.448 -26.304000000000002 86.304 -25.056Q84.16 -23.808 82.848 -21.088Q81.536 -18.368000000000002 81.536 -13.888ZM119.36 0.64Q116.352 0.64 114.368 -1.1199999999999999Q112.384 -2.88 112.384 -6.016Q112.384 -9.152000000000001 114.72 -11.456Q117.05600000000001 -13.76 122.56 -15.040000000000001L128.64000000000001 -16.448V-21.12Q128.64000000000001 -23.36 127.00800000000001 -24.928Q125.376 -26.496000000000002 123.13600000000001 -26.496000000000002Q122.24000000000001 -26.496000000000002 121.34400000000001 -26.304000000000002Q120.44800000000001 -26.112000000000002 118.976 -25.408V-19.52H114.88000000000001Q113.85600000000001 -19.52 113.44 -20.0Q113.024 -20.48 113.024 -21.696Q113.024 -23.488 114.56 -25.28Q116.096 -27.072 118.75200000000001 -28.256Q121.408 -29.44 124.736 -29.44Q129.344 -29.44 131.552 -27.552Q133.76 -25.664 133.76 -22.464000000000002V-4.288Q134.208 -3.84 135.072 -3.52Q135.936 -3.2 137.344 -3.2H139.776L139.96800000000002 -3.072V-2.88Q139.20000000000002 -1.472 137.69600000000003 -0.416Q136.192 0.64 134.01600000000002 0.64Q132.032 0.64 130.784 -0.416Q129.536 -1.472 129.024 -3.2H128.64000000000001Q126.976 -1.6 124.512 -0.48000000000000004Q122.048 0.64 119.36 0.64ZM117.376 -7.296Q117.376 -3.3280000000000003 122.176 -3.3280000000000003Q123.712 -3.3280000000000003 125.21600000000001 -3.648Q126.72 -3.968 128.64000000000001 -4.8V-14.272Q123.52000000000001 -13.312000000000001 121.15200000000002 -12.256Q118.784 -11.200000000000001 118.08000000000001 -9.984000000000002Q117.376 -8.768 117.376 -7.296ZM144.0 0.0V-1.024L148.032 -3.072V-22.144000000000002L144.192 -25.472V-25.92L152.128 -29.44H152.512L153.152 -23.552H153.344Q155.648 -26.624000000000002 157.664 -27.936Q159.68 -29.248 161.472 -29.248Q162.816 -29.248 163.712 -28.576Q164.608 -27.904 164.608 -26.560000000000002Q164.608 -26.176000000000002 164.416 -25.088L164.03199999999998 -22.72L157.184 -24.0Q154.88 -23.04 153.152 -20.544V-3.072L157.696 -1.024V0.0Z" fill="#e4ecec"/></g><g transform="translate(151,92)"><path d="M1.247 0.0V-10.121H7.583500000000001V-8.758000000000001H2.871V-5.814500000000001H7.4095V-4.4515H2.871V-1.363H7.583500000000001V0.0ZM15.495500000000002 -7.7865H15.365000000000002V0.0H13.944000000000003V-10.121H16.032000000000004L19.004500000000004 -2.3345000000000002H19.135V-10.121H20.556000000000004V0.0H18.468000000000004ZM42.963 0.17400000000000002Q41.6435 0.17400000000000002 40.7445 -0.29Q39.8455 -0.754 39.2655 -1.5225000000000002L40.3095 -2.523Q40.889500000000005 -1.8270000000000002 41.542 -1.50075Q42.194500000000005 -1.1745 43.021 -1.1745Q43.978 -1.1745 44.49275 -1.6095000000000002Q45.0075 -2.0445 45.0075 -2.8565Q45.0075 -3.5090000000000003 44.6305 -3.86425Q44.2535 -4.2195 43.34 -4.3790000000000004L42.238 -4.553Q41.513000000000005 -4.6690000000000005 41.02 -4.937250000000001Q40.527 -5.205500000000001 40.222500000000004 -5.5752500000000005Q39.918000000000006 -5.945 39.78025000000001 -6.40175Q39.642500000000005 -6.8585 39.642500000000005 -7.3660000000000005Q39.642500000000005 -8.8015 40.5705 -9.54825Q41.4985 -10.295 43.1225 -10.295Q44.326 -10.295 45.17425 -9.91075Q46.0225 -9.5265 46.5445 -8.8305L45.529500000000006 -7.8155Q45.109 -8.323 44.53625 -8.63475Q43.9635 -8.9465 43.1225 -8.9465Q42.2235 -8.9465 41.752250000000004 -8.56225Q41.281000000000006 -8.178 41.281000000000006 -7.4385Q41.281000000000006 -6.815 41.65075 -6.4597500000000005Q42.020500000000006 -6.104500000000001 42.963 -5.945L44.036 -5.7565Q45.399 -5.510000000000001 46.0225 -4.763250000000001Q46.646 -4.016500000000001 46.646 -2.9435000000000002Q46.646 -2.2475 46.40675 -1.6675Q46.167500000000004 -1.0875000000000001 45.696250000000006 -0.6815000000000001Q45.225 -0.2755 44.53625 -0.05075Q43.847500000000004 0.17400000000000002 42.963 0.17400000000000002ZM58.29900000000001 0.0 57.53050000000001 -2.697H54.31150000000001L53.543000000000006 0.0H51.89000000000001L54.848000000000006 -10.121H57.066500000000005L60.02450000000001 0.0ZM55.979000000000006 -8.4825H55.86300000000001L54.61600000000001 -4.0455000000000005H57.226000000000006ZM66.06600000000002 0.0V-10.121H67.69000000000001V-1.363H72.30100000000002V0.0ZM80.02450000000002 -10.121V-3.9005Q80.02450000000002 -3.277 80.06075000000001 -2.7695Q80.09700000000002 -2.262 80.27100000000002 -1.9067500000000002Q80.44500000000002 -1.5515 80.79300000000002 -1.363Q81.14100000000002 -1.1745 81.75000000000001 -1.1745Q82.35900000000002 -1.1745 82.70700000000002 -1.363Q83.05500000000002 -1.5515 83.22900000000001 -1.9067500000000002Q83.40300000000002 -2.262 83.43925000000002 -2.7695Q83.47550000000003 -3.277 83.47550000000003 -3.9005V-10.121H85.09950000000002V-4.1905Q85.09950000000002 -3.103 84.97625000000002 -2.2837500000000004Q84.85300000000002 -1.4645000000000001 84.49050000000003 -0.9207500000000001Q84.12800000000001 -0.377 83.46825000000001 -0.10149999999999999Q82.80850000000002 0.17400000000000002 81.75000000000001 0.17400000000000002Q80.69150000000002 0.17400000000000002 80.03175000000002 -0.10149999999999999Q79.37200000000001 -0.377 79.00950000000002 -0.9207500000000001Q78.64700000000002 -1.4645000000000001 78.52375000000002 -2.2837500000000004Q78.40050000000002 -3.103 78.40050000000002 -4.1905V-10.121ZM91.48900000000003 -10.121H94.50500000000002Q96.44800000000002 -10.121 97.38325000000003 -8.8305Q98.31850000000003 -7.54 98.31850000000003 -5.0605Q98.31850000000003 -2.581 97.38325000000003 -1.2905Q96.44800000000002 0.0 94.50500000000002 0.0H91.48900000000003ZM94.40350000000002 -1.334Q95.52000000000002 -1.334 96.06375000000003 -2.08075Q96.60750000000003 -2.8275 96.60750000000003 -4.2195V-5.9015Q96.60750000000003 -7.293500000000001 96.06375000000003 -8.04025Q95.52000000000002 -8.787 94.40350000000002 -8.787H93.09850000000003V-1.334ZM117.31800000000004 0.0V-10.121H121.10250000000003Q122.55250000000004 -10.121 123.31375000000003 -9.309000000000001Q124.07500000000003 -8.497 124.07500000000003 -7.0760000000000005Q124.07500000000003 -5.655 123.31375000000003 -4.843Q122.55250000000004 -4.031000000000001 121.10250000000003 -4.031000000000001H118.94200000000004V0.0ZM118.94200000000004 -5.3795H120.85600000000004Q122.36400000000003 -5.3795 122.36400000000003 -6.7715000000000005V-7.3950000000000005Q122.36400000000003 -8.7725 120.85600000000004 -8.7725H118.94200000000004ZM131.62450000000004 -10.121V-3.9005Q131.62450000000004 -3.277 131.66075000000004 -2.7695Q131.69700000000003 -2.262 131.87100000000004 -1.9067500000000002Q132.04500000000002 -1.5515 132.39300000000003 -1.363Q132.74100000000004 -1.1745 133.35000000000002 -1.1745Q133.95900000000003 -1.1745 134.30700000000002 -1.363Q134.65500000000003 -1.5515 134.82900000000004 -1.9067500000000002Q135.00300000000004 -2.262 135.03925000000004 -2.7695Q135.07550000000003 -3.277 135.07550000000003 -3.9005V-10.121H136.69950000000003V-4.1905Q136.69950000000003 -3.103 136.57625000000002 -2.2837500000000004Q136.45300000000003 -1.4645000000000001 136.09050000000002 -0.9207500000000001Q135.72800000000004 -0.377 135.06825000000003 -0.10149999999999999Q134.40850000000003 0.17400000000000002 133.35000000000002 0.17400000000000002Q132.29150000000004 0.17400000000000002 131.63175000000004 -0.10149999999999999Q130.97200000000004 -0.377 130.60950000000003 -0.9207500000000001Q130.24700000000004 -1.4645000000000001 130.12375000000003 -2.2837500000000004Q130.00050000000002 -3.103 130.00050000000002 -4.1905V-10.121ZM133.50950000000003 -10.8605 132.53800000000004 -11.3245 133.85750000000002 -13.9345 135.22050000000002 -13.2675ZM143.10350000000003 -10.121H146.59800000000004Q147.97550000000004 -10.121 148.73675000000003 -9.4105Q149.49800000000005 -8.700000000000001 149.49800000000005 -7.4675Q149.49800000000005 -6.583 149.06300000000005 -6.061Q148.62800000000004 -5.539000000000001 147.88850000000002 -5.3215V-5.2490000000000006Q148.77300000000002 -5.046 149.3095 -4.47325Q149.84600000000003 -3.9005 149.84600000000003 -2.8565Q149.84600000000003 -2.233 149.64300000000003 -1.711Q149.44000000000003 -1.189 149.06300000000005 -0.8047500000000001Q148.68600000000004 -0.42050000000000004 148.15675000000005 -0.21025000000000002Q147.62750000000003 0.0 146.98950000000002 0.0H143.10350000000003ZM146.49650000000003 -1.247Q147.30850000000004 -1.247 147.74350000000004 -1.5805000000000002Q148.17850000000004 -1.9140000000000001 148.17850000000004 -2.6535V-3.1755Q148.17850000000004 -3.915 147.74350000000004 -4.2485Q147.30850000000004 -4.582 146.49650000000003 -4.582H144.69850000000002V-1.247ZM146.26450000000003 -5.771Q147.03300000000004 -5.771 147.43175000000002 -6.06825Q147.83050000000003 -6.3655 147.83050000000003 -7.0615000000000006V-7.583500000000001Q147.83050000000003 -8.2795 147.43175000000002 -8.57675Q147.03300000000004 -8.874 146.26450000000003 -8.874H144.69850000000002V-5.771ZM156.36600000000004 0.0V-10.121H157.99000000000004V-1.363H162.60100000000003V0.0ZM168.86000000000004 0.0V-1.2325000000000002H171.23800000000006V-8.8885H168.86000000000004V-10.121H175.24000000000004V-8.8885H172.86200000000005V-1.2325000000000002H175.24000000000004V0.0ZM185.24000000000007 0.17400000000000002Q183.31150000000005 0.17400000000000002 182.37625000000006 -1.189Q181.44100000000006 -2.552 181.44100000000006 -5.0605Q181.44100000000006 -7.569 182.37625000000006 -8.932Q183.31150000000005 -10.295 185.24000000000007 -10.295Q185.97950000000006 -10.295 186.52325000000008 -10.099250000000001Q187.06700000000006 -9.903500000000001 187.45850000000007 -9.562750000000001Q187.85000000000005 -9.222000000000001 188.11825000000005 -8.765250000000002Q188.38650000000004 -8.3085 188.56050000000005 -7.7865L187.09600000000006 -7.293500000000001Q186.98000000000005 -7.641500000000001 186.83500000000004 -7.946000000000001Q186.69000000000005 -8.2505 186.47250000000005 -8.468Q186.25500000000005 -8.685500000000001 185.95775000000003 -8.816Q185.66050000000004 -8.9465 185.22550000000004 -8.9465Q184.15250000000006 -8.9465 183.65950000000004 -8.12725Q183.16650000000004 -7.308000000000001 183.16650000000004 -5.916V-4.205Q183.16650000000004 -2.813 183.65950000000004 -1.9937500000000001Q184.15250000000006 -1.1745 185.22550000000004 -1.1745Q185.66050000000004 -1.1745 185.95775000000003 -1.3050000000000002Q186.25500000000005 -1.4355 186.47250000000005 -1.653Q186.69000000000005 -1.8705 186.83500000000004 -2.1750000000000003Q186.98000000000005 -2.4795000000000003 187.09600000000006 -2.8275L188.56050000000005 -2.3345000000000002Q188.38650000000004 -1.8125 188.11825000000005 -1.35575Q187.85000000000005 -0.899 187.45850000000007 -0.55825Q187.06700000000006 -0.2175 186.52325000000008 -0.02174999999999999Q185.97950000000006 0.17400000000000002 185.24000000000007 0.17400000000000002ZM200.19900000000007 0.0 199.43050000000005 -2.697H196.21150000000006L195.44300000000007 0.0H193.79000000000005L196.74800000000005 -10.121H198.96650000000005L201.92450000000005 0.0ZM197.87900000000005 -8.4825H197.76300000000006L196.51600000000005 -4.0455000000000005H199.12600000000006Z" fill="#e4ecec" opacity=".85"/></g></svg></h1>
+    <p class="kicker">Boletín semanal</p>
+    <div class="edicion">
+      <span>Edición 12</span>
+      <span>23 – 29 de noviembre de 2026</span>
+      <span>18 artículos seleccionados de 92 registros encontrados</span>
+    </div>
+  </header>
+
+  <section class="esencial" aria-labelledby="esencial-titulo">
+    <h2 id="esencial-titulo">Lo más destacado en esta edición</h2>
+    <ul>
+      <li><a href="#f-43102120"><strong>Después del test positivo, la fila también es desigual</strong></a>: un estudio examina si las desigualdades socioeconómicas del tamizaje colorrectal siguen presentes en la adherencia a la colonoscopía de vigilancia, y suma a los factores socioeconómicos los de organización del programa.</li>
+      <li><a href="#f-43099059"><strong>La movilidad urbana no volvió al punto de partida</strong></a>: con más de 170 millones de registros de localización anonimizados y agregados de Argentina, Chile y Colombia, entre abril de 2020 y mayo de 2022, el trabajo sostiene que los cambios de movilidad posteriores a la COVID-19 reforzaron las desigualdades socioeconómicas.</li>
+      <li><a href="#f-43097085"><strong>La cobertura de tamizaje de mama tiene mapa</strong></a>: en India, un análisis espacial describe patrones, conglomerados y determinantes de la cobertura —que el fragmento de PubMed reporta en 0,87 %— y descompone las diferencias entre zonas rurales y urbanas.</li>
+      <li><a href="#f-43084440"><strong>Morir por causas del embarazo no es igual en el campo y en la ciudad</strong></a>: el análisis de los CDC toma 7.357 muertes relacionadas con el embarazo entre 2015 y 2024 y las ordena según el nivel urbano-rural del condado.</li>
+      <li><a href="#f-43099224"><strong>Más detección no siempre es más enfermedad</strong></a>: en Japón, la detección de aneurismas cerebrales no rotos en tamizaje cerebral subió entre 2013 y 2022, pero el alza dependió de uno de los seis programas incluidos.</li>
+    </ul>
+  </section>
+
+  <p class="aviso">
+    Página generada con inteligencia artificial y actualizada de forma automática cada lunes,
+    según criterios preestablecidos. Las fichas se redactan a partir de la información que entrega
+    PubMed, no del texto completo de los artículos. Revisa siempre la fuente original antes de citar.
+  </p>
+
+  <section class="busqueda">
+    <h2>Consultas ejecutadas en PubMed</h2>
+    <ul class="consultas">
+      <li>
+        <span class="q">cancer screening inequality</span>
+        <span class="n">18 registros</span>
+      </li>
+      <li>
+        <span class="q">health system access equity</span>
+        <span class="n">11 registros</span>
+      </li>
+      <li>
+        <span class="q">epidemiology surveillance population trends</span>
+        <span class="n">38 registros</span>
+      </li>
+      <li>
+        <span class="q">causal inference health policy</span>
+        <span class="n">3 registros</span>
+      </li>
+      <li>
+        <span class="q">latin america health inequality</span>
+        <span class="n">4 registros</span>
+      </li>
+      <li>
+        <span class="q">cost effectiveness health policy</span>
+        <span class="n">18 registros</span>
+      </li>
+      <li>
+        <span class="q">revista Cochrane Evid Synth Methods</span>
+        <span class="n">0 registros</span>
+      </li>
+    </ul>
+    <p class="totales">
+      Tres consultas usan filtro de fecha de publicación <strong>2026/11/23 – 2026/11/29</strong>
+      (siete días): <em>health system access equity</em>,
+      <em>epidemiology surveillance population trends</em> y
+      <em>cost effectiveness health policy</em>. Las otras cuatro
+      —<em>cancer screening inequality</em>, <em>causal inference health policy</em>,
+      <em>latin america health inequality</em> y la revista <em>Cochrane Evid Synth Methods</em>—
+      usan una ventana de catorce días, <strong>2026/11/16 – 2026/11/29</strong>, porque esa
+      literatura entra a PubMed con menos volumen o con retraso. Orden por fecha descendente en
+      todas. Se leyeron hasta los <strong>50</strong> registros más recientes de cada consulta, o
+      todos cuando devolvió menos, y se seleccionaron <strong>18</strong>. La consulta de la revista
+      <em>Cochrane Evid Synth Methods</em> se ejecutó sin problema y devolvió cero registros: esa
+      quincena la revista no publicó artículos nuevos.
+    </p>
+  </section>
+
+  <!-- ============ CÁNCER Y POLÍTICAS ============ -->
+  <section class="tema" id="sec-onco" data-hue="onco">
+    <div class="tema-cab">
+      <h2>Cáncer y políticas de salud</h2>
+      <span class="cuenta">5 artículos</span>
+    </div>
+    <div class="fichas">
+      <article class="ficha" id="f-43102120">
+        <p class="meta"><span class="revista">Journal of Medical Screening</span><span class="sep">·</span><span>27 nov 2026</span><span class="sep">·</span><span>Fogh Jørgensen S et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43102120/">Impact of socioeconomic and organizational factors on adherence to colonoscopy surveillance programs after positive fecal immunochemical test screening.</a></h3>
+        <p>Examina la adherencia a los programas de colonoscopía de vigilancia en personas con un test inmunoquímico fecal positivo, y mide junto a los factores socioeconómicos los de organización del programa. El fragmento de PubMed plantea la pregunta de si las desigualdades socioeconómicas del tamizaje colorrectal basado en test fecal persisten a lo largo de la ruta de vigilancia posterior.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es justo el tramo que el tamizaje suele dejar fuera de la medición: lo que pasa después del resultado positivo. Esa es la misma pregunta de la garantía de oportunidad en el GES, y acá está planteada con desigualdad socioeconómica y organización del servicio en el mismo modelo.</p>
+      </article>
+
+      <article class="ficha" id="f-43097085">
+        <p class="meta"><span class="revista">J Epidemiol Glob Health</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Garg P et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43097085/">Spatial Epidemiology of Breast Cancer Screening Uptake in India: Patterns, Clusters, Determinants and Decomposition.</a></h3>
+        <p>Describe la cobertura del tamizaje de cáncer de mama en India con herramientas de epidemiología espacial: patrones, conglomerados y determinantes, más una descomposición de las diferencias de cobertura. El fragmento de PubMed reporta una cobertura nacional muy baja, de 0,87 %, y disparidades entre zonas rurales y urbanas a lo largo de las regiones.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es el paquete metodológico completo para una pregunta territorial: dónde se concentra la baja cobertura y cuánto de la brecha explica cada determinante. El análisis de descomposición es el que conviene mirar de cerca para replicarlo con las comunas del sur.</p>
+      </article>
+
+      <article class="ficha" id="f-43085127">
+        <p class="meta"><span class="revista">Social Science &amp; Medicine</span><span class="sep">·</span><span>24 nov 2026</span><span class="sep">·</span><span>Luxardo N et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43085127/">The Sisyphus effect on interventions in the cancer care and control continuum and the hidden sides of global/local…</a></h3>
+        <p>Estudio de casos múltiples basado en etnografía multisituada, realizado entre 2016 y 2025 en Argentina, sobre cuatro intervenciones del continuo de control del cáncer: la vacuna contra el VPH, el tamizaje de cuello uterino basado en VPH, el tamizaje de mama y el alivio del dolor por cáncer.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Pone nombre a algo que se ve seguido en la región: intervenciones que hay que volver a empujar cada cierto tiempo porque no logran quedar instaladas. Son cuatro casos argentinos seguidos durante nueve años, el tipo de evidencia cualitativa que explica por qué un programa correcto en el papel no se sostiene.</p>
+      </article>
+
+      <article class="ficha" id="f-43102622">
+        <p class="meta"><span class="revista">Cancer Causes &amp; Control</span><span class="sep">·</span><span>27 nov 2026</span><span class="sep">·</span><span>Wang Y et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43102622/">Changing gastric cancer epidemiology in the U.S.: age-specific patterns in stage at diagnosis and treatment by…</a></h3>
+        <p>Examina las tendencias temporales de la etapa al diagnóstico y del tratamiento del cáncer gástrico por raza o etnia y por subgrupo asiático, con patrones específicos por edad. El fragmento de PubMed sitúa el trabajo en el contexto del aumento de los cánceres de inicio temprano.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Cruza etapa al diagnóstico con tratamiento y con grupo poblacional, que es la forma de distinguir si la brecha aparece en la detección o después de ella. El desglose por edad importa porque el cáncer de inicio temprano cambia a quién hay que buscar.</p>
+      </article>
+
+      <article class="ficha" id="f-43039221">
+        <p class="meta"><span class="revista">Journal of Cancer Policy</span><span class="sep">·</span><span>16 nov 2026</span><span class="sep">·</span><span>Russell B et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43039221/">Ethnicity and Cancer Care in Europe: A Systematic Review.</a></h3>
+        <p>Revisión sistemática de las desigualdades en la atención del cáncer asociadas a la etnia en Europa. Según el fragmento de PubMed, la etnia se define de forma inconsistente entre los estudios europeos revisados.</p>
+        <p class="porque"><b>Por qué mirarlo</b>El hallazgo útil acá es el problema de medición: si cada estudio define distinto la variable, los resultados no se pueden sumar. Vale tenerlo presente antes de usar pueblo originario o ruralidad como variable de equidad en datos chilenos.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ SISTEMAS Y SERVICIOS ============ -->
+  <section class="tema" id="sec-sist" data-hue="sist">
+    <div class="tema-cab">
+      <h2>Sistemas y servicios de salud</h2>
+      <span class="cuenta">3 artículos</span>
+    </div>
+    <div class="fichas">
+      <article class="ficha" id="f-43102601">
+        <p class="meta"><span class="revista">Soc Psychiatry Psychiatr Epidemiol</span><span class="sep">·</span><span>27 nov 2026</span><span class="sep">·</span><span>Nyikavaranda P et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43102601/">Migration status, ethnicity and emergency referral into secondary mental health care among women: an analysis of routine…</a></h3>
+        <p>Analiza la vía de entrada a la atención de salud mental especializada en mujeres, según situación migratoria y etnia, con registros clínicos desidentificados de un servicio del sistema público inglés. El fragmento de PubMed describe la población: mujeres de 18 años y más con una derivación aceptada a servicios de salud mental de adultos desde el 1 de enero de 2007.</p>
+        <p class="porque"><b>Por qué mirarlo</b>La pregunta no es si la persona llegó, sino por qué puerta: una derivación de urgencia suele ser la señal de que el acceso programado falló. Ese indicador se puede construir con registros administrativos, y sirve igual para cáncer.</p>
+      </article>
+
+      <article class="ficha" id="f-43082029">
+        <p class="meta"><span class="revista">Pediatric Blood &amp; Cancer</span><span class="sep">·</span><span>25 nov 2026</span><span class="sep">·</span><span>Beauchemin MP et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43082029/">Pediatric Oncology Financial Screening Processes and Resources: A Report From ACCL20N1CD, a Children's Oncology Group…</a></h3>
+        <p>Describe los procesos y los recursos con que los centros de oncología pediátrica detectan dificultades económicas en las familias. Según el fragmento de PubMed, 29 % de los centros informó contar con navegadores financieros en su entorno de atención, los procesos de respuesta a la evaluación variaron, y entre los 20 centros que informaron evaluación de rutina, 3 (15 %) usaban un instrumento estandarizado.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Muestra que el tamizaje del riesgo económico de la familia casi no está sistematizado, incluso en una red de centros organizada. El gasto de bolsillo en cáncer es un problema conocido acá y este trabajo da el formato para medir qué capacidad de respuesta tiene cada centro.</p>
+      </article>
+
+      <article class="ficha" id="f-43067132">
+        <p class="meta"><span class="revista">Archives of Medical Research</span><span class="sep">·</span><span>21 nov 2026</span><span class="sep">·</span><span>Méndez-Sánchez N et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43067132/">Hepatitis C Elimination in Latin America: Progress, Disparities, and Lessons for the Next Phase of Liver Health.</a></h3>
+        <p>Revisión sobre el avance de la eliminación de la hepatitis C en América Latina, sus disparidades y las lecciones para la etapa siguiente. El fragmento de PubMed recuerda las metas de la OMS para 2030: reducir 90 % las nuevas infecciones, reducir 65 % la mortalidad asociada y diagnosticar al 90 % de las personas infectadas.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es un caso regional de política con metas numéricas y plazo, donde el cuello de botella está en el diagnóstico y no en el tratamiento. El paralelo con cáncer es directo: la meta existe, el tratamiento existe, y lo que falta es encontrar a la gente.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ECONOMÍA DE LA SALUD ============ -->
+  <section class="tema" id="sec-eco" data-hue="eco">
+    <div class="tema-cab">
+      <h2>Economía de la salud</h2>
+      <span class="cuenta">3 artículos</span>
+    </div>
+    <div class="fichas">
+      <article class="ficha" id="f-43074385">
+        <p class="meta"><span class="revista">Int J Technol Assess Health Care</span><span class="sep">·</span><span>24 nov 2026</span><span class="sep">·</span><span>Cho SJ et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43074385/">Why health technology reassessment recommendations are not reflected in coverage decisions: a case study from Korea.</a></h3>
+        <p>Analiza por qué las recomendaciones de reevaluación de tecnologías sanitarias no se traducen en decisiones de cobertura, en el seguro nacional de salud de Corea. Según el fragmento de PubMed, el estudio revisa documentos de deliberación de reembolso y atiende a la evidencia clínica, la costo-efectividad y el fundamento de política; los mecanismos de desalineamiento difirieron según el tipo de cobertura.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es el eslabón que casi nunca se estudia: qué pasa entre el informe de evaluación económica y la decisión de financiar. Si el objetivo es que la evidencia mueva la política, conviene conocer dónde se pierde.</p>
+      </article>
+
+      <article class="ficha" id="f-42414056">
+        <p class="meta"><span class="revista">British Journal of General Practice</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Conroy M et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/42414056/">Impact of local enhanced incentive schemes on the performance of general practices within the UK: a systematic review.</a></h3>
+        <p>Revisión sistemática del efecto de los esquemas locales de incentivos reforzados sobre el desempeño de los centros de atención primaria en el Reino Unido. El fragmento de PubMed consigna que ocho estudios abordaron el efecto sobre las desigualdades en salud, que ningún estudio abordó la costo-efectividad ni las medidas de resultado o de experiencia reportadas por el paciente, y que los estudios futuros deberían usar métodos más robustos.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Pagar por desempeño es una de las palancas que más se propone y menos se evalúa bien: acá queda registrado que el costo-efectividad de estos esquemas no está estudiado. El llamado a usar métodos más robustos es exactamente el espacio donde entran los diseños cuasiexperimentales.</p>
+      </article>
+
+      <article class="ficha" id="f-43077986">
+        <p class="meta"><span class="revista">Vaccine</span><span class="sep">·</span><span>24 nov 2026</span><span class="sep">·</span><span>Cho BH et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43077986/">Healthcare utilization and direct medical costs of respiratory syncytial virus (RSV) among Medicare fee-for-service…</a></h3>
+        <p>Cuantifica el uso de servicios y los costos médicos directos del virus respiratorio sincicial en beneficiarios de Medicare, a partir de datos administrativos de pago. Según el fragmento de PubMed, identificó 138.302 episodios de VRS: 12,5 % correspondió a hospitalizaciones —de las cuales 9,9 % terminó en una estadía posterior en centro de cuidados— 13,8 % tuvo consultas ambulatorias incluidas las de urgencia, y 73,6 % solo consultas ambulatorias no de urgencia.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es la línea de base de costos que toda evaluación de una vacuna necesita antes de modelar: cuánto cuesta hoy la enfermedad y por qué nivel de atención pasa. El método vale más que el resultado: el costo sale de registros de pago, igual que podría salir del FONASA.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ EPIDEMIOLOGÍA Y VIGILANCIA ============ -->
+  <section class="tema" id="sec-epi" data-hue="epi">
+    <div class="tema-cab">
+      <h2>Epidemiología y vigilancia</h2>
+      <span class="cuenta">4 artículos</span>
+    </div>
+    <div class="fichas">
+      <article class="ficha" id="f-43084440">
+        <p class="meta"><span class="revista">MMWR</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Busacker AA et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43084440/">Differences Between Urban and Rural Counties in Pregnancy-Related Deaths - United States, 2015-2024.</a></h3>
+        <p>Análisis de los CDC sobre las muertes relacionadas con el embarazo según el nivel urbano-rural del condado. Según el fragmento de PubMed, toma 7.357 muertes ocurridas entre 2015 y 2024, registradas en el sistema de vigilancia de mortalidad del embarazo.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es la comparación urbano-rural hecha sobre un sistema de vigilancia estable y con diez años de datos, el formato que te interesa para cáncer en el sur. Fíjate en cómo clasifican el nivel de ruralidad del territorio: esa definición decide el resultado.</p>
+      </article>
+
+      <article class="ficha" id="f-43099224">
+        <p class="meta"><span class="revista">Neurosurgical Review</span><span class="sep">·</span><span>27 nov 2026</span><span class="sep">·</span><span>Ikawa F et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43099224/">Trends in unruptured cerebral aneurysm detection at brain screening in Japan, 2013-2022: a multicenter study.</a></h3>
+        <p>Examina la tendencia de detección de aneurismas cerebrales no rotos en programas de tamizaje cerebral en Japón, entre 2013 y 2022. Según el fragmento de PubMed, la detección aumentó en el conjunto, pero el aumento dependió de uno de los seis programas incluidos: en los otros cinco el resultado era compatible tanto con un descenso como con un alza. El trabajo cubre a quienes asisten por primera vez, no a la población.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es una lección de lectura de datos de tamizaje: un alza agregada puede venir de un solo centro, y la población tamizada no es la población. Material directo para la clase de metodología y advertencia para cualquier indicador de detección construido con datos de programas.</p>
+      </article>
+
+      <article class="ficha" id="f-43097233">
+        <p class="meta"><span class="revista">J Epidemiol Glob Health</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Jain S et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43097233/">Antimicrobial Resistance in Ukraine and Neighboring Poland Before and During Russia's Full-Scale Invasion of Ukraine…</a></h3>
+        <p>Compara la resistencia antimicrobiana en Ucrania y en Polonia antes y durante la invasión. Según el fragmento de PubMed, la resistencia de <em>Acinetobacter</em> a carbapenémicos subió en Ucrania de 74,2 % a 83,0 % y no en Polonia (79,1 % a 78,1 %), con una razón de odds ratios de 1,80 (IC 95 % 1,17–2,77). En el mismo período, la cobertura del sistema de vigilancia ucraniano pasó de 1 % a 45 % de la población entre 2019 y 2025.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Trae las dos cosas juntas: un diseño de comparación con país vecino como control, y un cambio enorme en la cobertura del sistema que mide. Vale leerlo pensando en cómo separar el cambio real del cambio en la capacidad de observar.</p>
+      </article>
+
+      <article class="ficha" id="f-43078112">
+        <p class="meta"><span class="revista">The Lancet</span><span class="sep">·</span><span>24 nov 2026</span><span class="sep">·</span><span>Clifton S et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43078112/">Prevalence and trends in sexual behaviour in Britain from 1990 to 2024: findings from the repeated cross-sectional…</a></h3>
+        <p>Reporta prevalencias y tendencias del comportamiento sexual en Gran Bretaña entre 1990 y 2024, con las encuestas Natsal, una serie de muestras probabilísticas repetidas desde 1990. El fragmento de PubMed consigna que Natsal-4, levantada entre 2022 y 2024, combinó cuestionario aplicado por entrevistador y autoaplicado.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Es el ejemplo mayor de vigilancia por encuestas repetidas con muestra probabilística: treinta y cuatro años de serie comparable. Mira el cambio de modo de aplicación entre olas, porque ahí está el riesgo de confundir cambio de conducta con cambio de instrumento.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ MÉTODOS Y CIENCIA DE DATOS ============ -->
+  <section class="tema" id="sec-met" data-hue="met">
+    <div class="tema-cab">
+      <h2>Métodos y ciencia de datos</h2>
+      <span class="cuenta">3 artículos</span>
+    </div>
+    <div class="fichas">
+      <article class="ficha" id="f-43099059">
+        <p class="meta"><span class="revista">Nature Communications</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Cabrera C et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43099059/">Sustained changes to urban mobility after COVID-19 reinforced socioeconomic inequalities in Argentina, Chile and Colombia…</a></h3>
+        <p>Analiza los cambios sostenidos de movilidad urbana posteriores a la COVID-19 en Argentina, Chile y Colombia. Según el fragmento de PubMed, usa más de 170 millones de registros de localización anonimizados y agregados de usuarios de Meta-Facebook, entre abril de 2020 y mayo de 2022, y parte de que el efecto de largo plazo de la pandemia sobre la movilidad en América Latina se conoce poco.</p>
+        <p class="porque"><b>Por qué mirarlo</b>Trae datos chilenos y una fuente de datos que casi no se usa en salud pública local: huellas de movilidad a escala masiva. Si la movilidad quedó repartida de forma desigual, la capacidad de llegar a un centro de tratamiento también, y eso es medible con esta clase de dato.</p>
+      </article>
+
+      <article class="ficha" id="f-42225393">
+        <p class="meta"><span class="revista">British Journal of General Practice</span><span class="sep">·</span><span>26 nov 2026</span><span class="sep">·</span><span>Estupiñán Fernández de Mesa M et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/42225393/">Exploring patient satisfaction, care experience, and access to primary care services - who are we listening to? a systematic scoping review of surveys.</a></h3>
+        <p>Revisión exploratoria sistemática de las encuestas validadas que se usan para evaluar la calidad en atención primaria. Según el fragmento de PubMed, el objetivo fue identificarlas en la literatura global y valorar, con el marco de candidacy, si fueron diseñadas para captar a los grupos menos atendidos.</p>
+        <p class="porque"><b>Por qué mirarlo</b>La pregunta del título es la que más se olvida: a quién llega el instrumento con que se mide la experiencia de atención. Si la encuesta no alcanza a los grupos con peor acceso, el indicador de satisfacción se ve mejor justamente donde el sistema falla.</p>
+      </article>
+
+      <article class="ficha" id="f-43081318">
+        <p class="meta"><span class="revista">Epidemiologia</span><span class="sep">·</span><span>20 nov 2026</span><span class="sep">·</span><span>White R et al.</span></p>
+        <h3><a href="https://pubmed.ncbi.nlm.nih.gov/43081318/">Built Environment and Mental Health Inequalities: An Integrative Agenda for Environmental Epidemiology.</a></h3>
+        <p>Propone una agenda integradora para la epidemiología ambiental en el estudio del entorno construido y las desigualdades de salud mental. El fragmento de PubMed sostiene que la vivienda y el barrio son determinantes modificables, que convertir esa evidencia en prevención equitativa exige más que vincular exposiciones individuales con desenlaces psicológicos, y menciona explícitamente la incertidumbre causal como problema.</p>
+        <p class="porque"><b>Por qué mirarlo</b>El punto de fondo es metodológico y se aplica a cualquier exposición territorial: con datos de barrio, la asociación es fácil y la inferencia causal no. Sirve para ordenar qué supuestos hay que declarar cuando la unidad de análisis es el territorio y no la persona.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ METODOLOGÍA ============ -->
+  <section class="metodo" id="sec-metodo">
+    <h2>Cómo se arma este boletín</h2>
+    <p>
+      Cada lunes se ejecutan sobre PubMed las siete consultas de la tabla superior. Tres llevan
+      filtro de fecha de publicación acotado a los siete días previos y cuatro a los catorce, entre
+      ellas una acotada a la revista <em>Cochrane Evidence Synthesis and Methods</em>, porque esa
+      literatura entra a PubMed con menos volumen o con retraso. En todas el orden es descendente por
+      fecha. Se leen hasta los 50 registros más recientes de cada consulta, se descartan los que no
+      son investigación en salud pública y los que ya aparecieron en las dos ediciones anteriores, y
+      se redactan las fichas de los seleccionados.
+      Esta misma página se actualiza con la nueva edición y conserva el enlace.
+    </p>
+
+    <h3>Fuentes</h3>
+    <ul>
+      <li><strong>PubMed</strong> es la fuente principal. Cubre las revistas indexadas en inglés y también las hispanas indexadas en MEDLINE: <em>Gaceta Sanitaria</em>, <em>Revista Española de Salud Pública</em>, <em>Salud Pública de México</em>, <em>Revista Panamericana de Salud Pública</em>, <em>Revista Médica de Chile</em>.</li>
+      <li><strong>LILACS/BVS y SciELO</strong> se evaluaron y quedaron descartados porque bloquean el acceso automatizado, de modo que no pueden incorporarse como segunda fuente. La cobertura latinoamericana se hace con la consulta <em>latin america health inequality</em> de PubMed, a catorce días.</li>
+      <li>Los enlaces apuntan al registro en PubMed. Cuando se dispone del identificador PMID el enlace es directo; en el resto de los casos es una búsqueda por título exacto.</li>
+    </ul>
+
+    <h3>Criterios de selección</h3>
+    <ul>
+      <li>Artículos originales, revisiones sistemáticas y documentos de consenso. Se excluyen cartas, editoriales y correcciones.</li>
+      <li>Se privilegian los estudios con datos poblacionales o administrativos por sobre las series clínicas.</li>
+      <li>Se prioriza lo publicado en América Latina y España cuando la calidad es comparable.</li>
+      <li>La línea <em>Por qué mirarlo</em> es un comentario de relevancia, no un hallazgo del artículo.</li>
+    </ul>
+
+<div class="pendiente">
+      <b>Nota sobre esta edición.</b> Las siete consultas se ejecutaron. PubMed activó su límite de
+      peticiones en tres de ellas —<em>cancer screening inequality</em>,
+      <em>epidemiology surveillance population trends</em> y <em>cost effectiveness health
+      policy</em>— y hubo que esperar entre cuatro y ocho minutos antes de obtener cada página; las
+      tres se leyeron completas después. La consulta acotada a la revista
+      <em>Cochrane Evidence Synthesis and Methods</em> volvió a funcionar con el filtro de fechas y
+      devolvió cero registros por segunda quincena consecutiva, de modo que esta edición no trae
+      artículos de síntesis de evidencia por esa vía. La consulta
+      <em>causal inference health policy</em> devolvió solo tres registros, uno de ellos ya publicado
+      en la edición anterior, así que la sección de métodos se armó con tres trabajos: la agenda de
+      epidemiología ambiental que llegó por esa consulta, la revisión de encuestas de experiencia de
+      atención y el estudio de movilidad urbana con datos de localización a gran escala. En cambio la consulta latinoamericana rindió bien: esta edición trae tres artículos de
+      la región —la etnografía argentina sobre el continuo de control del cáncer, el panorama de
+      eliminación de la hepatitis C en América Latina y el estudio de movilidad urbana en Argentina,
+      Chile y Colombia, que es el único con datos chilenos—. En la consulta de epidemiología y
+      vigilancia, los cinco registros más antiguos de la página llegaron en forma resumida y no
+      verbatim, así que se descartaron de la selección por precaución; los otros 33 se leyeron
+      completos. Los títulos en inglés se transcriben completos cuando caben y se cortan con puntos
+      suspensivos cuando son muy largos; el enlace al registro lleva siempre al título íntegro.
+    </div>
+    <h3>Declaración de transparencia e intereses</h3>
+    <p>
+      <strong>Cómo se produce esta página.</strong> Cada edición la genera un asistente de inteligencia
+      artificial (Claude, de Anthropic) que ejecuta de forma automática un conjunto fijo de búsquedas en
+      PubMed, aplica criterios de selección definidos de antemano y redacta las fichas. Los criterios los
+      estableció un académico de salud pública y están descritos en esta misma página. El proceso corre
+      cada lunes y nadie revisa el resultado antes de que se publique.
+    </p>
+    <p>
+      <strong>Qué implica.</strong> Las fichas se redactan a partir del título y del fragmento de resumen
+      que muestra PubMed, no del texto completo de los artículos. Ningún contenido pasa por revisión por
+      pares ni por verificación humana artículo por artículo. Un sistema de inteligencia artificial puede
+      cometer errores de interpretación, de atribución o de énfasis. El enlace al registro original es la
+      única fuente de verdad: consúltalo antes de citar.
+    </p>
+    <p>
+      <strong>Qué no es.</strong> Este boletín no es una revisión sistemática, no constituye recomendación
+      clínica ni de salud pública y no reemplaza la lectura de las fuentes primarias.
+    </p>
+    <p>
+      <strong>Intereses.</strong> El boletín no recibe financiamiento, patrocinio ni contraprestación de
+      ningún tipo. No existe vínculo comercial ni de otra naturaleza con las revistas, los autores o las
+      instituciones cuyos artículos se seleccionan. La única fuente consultada es PubMed, de la Biblioteca
+      Nacional de Medicina de Estados Unidos, a través de su interfaz pública.
+    </p>
+  </section>
+
+  <p class="pie">Edición 12 · generada el 30 de noviembre de 2026 · próxima edición: lunes 7 de diciembre</p>
+
+</div>
+
+</body></html>
